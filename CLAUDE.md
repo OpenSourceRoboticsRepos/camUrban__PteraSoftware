@@ -162,3 +162,12 @@ The practical consequences are worth internalizing before planning any git workf
 - Forgetting to read `TYPE_HINT_AND_DOCSTRING_STYLE.md` before writing docstrings
 - Forgetting to read `ANGLE_VECTORS_AND_TRANSFORMATIONS.md` and `AXES_POINTS_AND_FRAMES.md` before working with vector-valued variables. If in doubt, before writing code, read both of these documents
 - Forgetting to read `WRITING_STYLE.md` before writing documentation, docstrings, or comments
+
+## Docker (replication)
+
+<!-- osrr-prebuilt-image -->
+- Prebuilt image (instead of building): the fork's GitHub Actions workflow (`.github/workflows/osrr-docker.yml`)
+  builds this Dockerfile on every push to `osrr-replication` and publishes it as a public package (linux/amd64):
+  `docker pull ghcr.io/opensourceroboticsrepos/camurban__pterasoftware:demo`
+  `docker tag ghcr.io/opensourceroboticsrepos/camurban__pterasoftware:demo osrr/campurban__pterasoftware:demo`
+  then use the same `docker run` command as above. The demo itself still runs locally (data/GPU as noted above).
